@@ -24,7 +24,7 @@ All data comes from the [Western Pennsylvania Regional Data Center (WPRDC)](http
 - **[Pittsburgh Police Arrest Data](https://data.wprdc.org/dataset/arrest-data):** one row per arrest made by Pittsburgh police, including the neighborhood where the incident happened. Covers 2016 through November 2023, when the dataset stopped updating. Used for the safety submetric.
 - **[City of Pittsburgh Trees](https://data.wprdc.org/dataset/city-trees):** one row per tree maintained by the City, including its species, size, condition, address, and neighborhood. Has not updated since 2020. Used for the greenery submetric.
 - **[City of Pittsburgh Playgrounds](https://data.wprdc.org/dataset/playgrounds):** one row per City playground, including its name, park, street, and neighborhood. Has not updated since 2021. Used for the recreation submetric.
-- **[Pittsburgh Neighborhoods](https://data.wprdc.org/dataset/neighborhoods2):** the shapefile of Pittsburgh's 90 official neighborhoods (in the `Neighborhoods` folder, from the Skills Lab 9 Data Visualization lab). Used to match neighborhood names across datasets and to draw the maps.
+- **[Pittsburgh Neighborhoods](https://data.wprdc.org/dataset/neighborhoods2):** the shapefile of Pittsburgh's 90 official neighborhoods (in the `Neighborhoods` folder). Used to match neighborhood names across datasets and to draw the maps.
 
 ## Files
 
